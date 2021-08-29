@@ -7,7 +7,8 @@ Welcome to the WebMobileProgramming wiki!
 
 3. Download the desktop application
 4. Clone an Existing project to you system. 
-5. Add a new file in local and perform Push Origin to push file to cloud
+5. Add a new file in local and perform Push Origin to push file to cloud 
+OR
 6. Use < git clone > command to clone your repository to your local using the repository URL.
 ![clonning image](https://github.com/mp8dx/WebMobileProgramming/blob/main/ICP1/Documentation/cloneImageUsingcmd.png)
 
