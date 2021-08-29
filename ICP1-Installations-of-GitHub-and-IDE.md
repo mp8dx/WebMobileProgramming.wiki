@@ -27,6 +27,9 @@ OR
 
 ![added all files to Git](https://github.com/mp8dx/WebMobileProgramming/blob/main/ICP1/Documentation/addedtoGIT.png)
 
+SOURCE CODE : index.htm
+![source code image](https://github.com/mp8dx/WebMobileProgramming/blob/main/ICP1/Documentation/htmlSourceCode.png)
+
 
 
 
